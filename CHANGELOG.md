@@ -1,13 +1,16 @@
-# Historique de Verdélia 2,5D
+# Historique du prototype alpha Verdélia 2D / 2,5D
 
 Numérotation introduite le 21 octobre 2026 pour la publication GitHub.
+Cette branche du projet est présentée comme un prototype alpha ;
+[la suite en vraie 3D est disponible ici](https://github.com/Aloxx08/Verdelia-3D).
+Le tag technique v0.2.0 est conservé pour préserver l'archive déjà publiée.
 Les étapes antérieures sont reconstituées à partir de `PROJECT.md` et du guide.
 Elles ne sont pas d'anciennes publications GitHub. Les anciens états du code
 n'étant pas conservés, seuls l'état actuel et son exécutable sont archivés.
 Les versions anciennes V1/V2/V3 mentionnées dans PROJECT.md ne correspondent
 pas aux nouveaux numéros ci-dessous.
 
-## 0.2.0 — Village vivant et rendu accéléré (état actuel)
+## Alpha 0.2.0 — Village vivant et rendu accéléré (état actuel)
 
 Étapes réalisées après la refonte de l'interface :
 
@@ -55,3 +58,4 @@ Une correction autorisée pourra donner 0.2.1 ; un ensemble de fonctionnalités
 pourra donner 0.3.0. Chaque livraison devra avoir ses propres notes, un tag
 sur le code réellement livré et une archive correspondante. Aucun ajout au
 jeu n'est autorisé par ces simples exemples de numérotation.
+

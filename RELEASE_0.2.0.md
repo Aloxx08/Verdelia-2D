@@ -1,6 +1,11 @@
-# Verdélia 2,5D — 0.2.0
+# Verdélia — Prototype alpha 2D / 2,5D — 0.2.0
 
-Première version archivée sur GitHub du jeu desktop isométrique.
+Première version archivée du **prototype alpha** desktop isométrique.
+
+**[Continuer vers Verdélia 3D →](https://github.com/Aloxx08/Verdelia-3D)**
+
+Ce dépôt conserve la première étape 2D / 2,5D du projet ; la suite en vraie
+3D est développée dans le dépôt lié ci-dessus. Les sauvegardes sont distinctes.
 
 - Huit époques et sept familles de bâtiments.
 - Population, argent, savoir, énergie, pollution, bien-être et recherches.
@@ -24,3 +29,4 @@ sont comparées avant et après préparation.
 
 Les sauvegardes personnelles (`%LOCALAPPDATA%\Verdelia`) sont exclues.
 Prototype encore stylisé, sans garantie de performance identique sur tous les PC.
+

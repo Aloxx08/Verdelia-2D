@@ -19,3 +19,19 @@ exclu de ce dépôt et de l'archive. Aucune sauvegarde personnelle publiée.
 Validation : comparaison SHA-256 des fichiers existants et du jeu archivé,
 vérification du dépôt privé, du tag et de la présence de l'archive sur GitHub.
 Pas de compilation ni de lancement du jeu pour cette publication.
+
+## 21 octobre 2026 — Présentation comme prototype alpha et lien vers la 3D
+
+Demande : « j'aurais aimé que la version 2D soit plutôt noté comme un
+prototype alpha […] et que ce même github amène ensuite vers la version 3D
+par un autre lien ».
+
+Périmètre : présentation du README, historique et notes de publication ;
+titre de la publication et description du dépôt ; lien visible vers
+https://github.com/Aloxx08/Verdelia-3D et lien de site du dépôt vers la 3D.
+Le numéro et le tag v0.2.0 ainsi que l'archive existante sont conservés.
+Le statut de préversion est conservé. Aucun changement de visibilité.
+
+Contrôles : empreintes des fichiers du jeu, scripts, visuels, PROJECT.md,
+AGENTS.md et guide existant inchangées ; publication Git et vérification
+des titres, liens et statut privé par l'API GitHub. Aucune compilation.

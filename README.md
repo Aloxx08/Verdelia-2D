@@ -1,14 +1,23 @@
-# Verdélia — À travers les âges (2,5D)
+# Verdélia — Prototype alpha 2D / 2,5D
 
-Jeu desktop Windows de construction et de gestion en vue isométrique.
+Prototype alpha desktop Windows de construction et de gestion en vue isométrique.
 Développez une communauté de la Préhistoire à l'époque contemporaine :
 population, argent, savoir, énergie, pollution et bien-être.
 
-Cette version est indépendante de [Verdélia 3D](https://github.com/Aloxx08/Verdelia-3D).
+## Continuer vers Verdélia 3D
+
+Ce dépôt conserve le **prototype alpha 2D / 2,5D**, première étape du projet.
+La suite en vraie 3D se trouve dans un dépôt séparé :
+
+**[Découvrir Verdélia 3D →](https://github.com/Aloxx08/Verdelia-3D)**
+
+[Télécharger la version 3D](https://github.com/Aloxx08/Verdelia-3D/releases).
+Les deux dépôts sont privés : leur accès nécessite les droits correspondants.
+Les jeux et leurs sauvegardes restent indépendants.
 
 ## Jouer
 
-Télécharger l'archive Windows de la [version 0.2.0](https://github.com/Aloxx08/Verdelia-2D/releases/tag/v0.2.0),
+Télécharger l'archive Windows de la [prototype alpha 0.2.0](https://github.com/Aloxx08/Verdelia-2D/releases/tag/v0.2.0),
 l'extraire entièrement et lancer `Verdelia.exe`. `Jouer.cmd` permet aussi de
 compiler les sources fournies puis de démarrer le jeu.
 
@@ -21,7 +30,7 @@ n'est nécessaire pour jouer.
 
 - [Guide complet et commandes](LISEZ-MOI.md).
 - [Historique des mises à jour](CHANGELOG.md).
-- [Notes de la version 0.2.0](RELEASE_0.2.0.md).
+- [Notes du prototype alpha 0.2.0](RELEASE_0.2.0.md).
 - [Vision et historique détaillé du projet](PROJECT.md), conservés à l'identique.
 
 La version actuelle comprend huit époques, sept familles de bâtiments, les
@@ -33,3 +42,4 @@ Sauvegarde locale : `%LOCALAPPDATA%\Verdelia\civilisation.xml`, avec copie `.bak
 Les sauvegardes personnelles ne sont jamais incluses dans ce dépôt ou l'archive.
 
 ![Village isométrique](apercu-gpu.png)
+
