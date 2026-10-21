@@ -1,0 +1,23 @@
+# Dossiers indépendants, caches et livraisons
+/Verdelia-3D-Prototype/
+/tmp/
+/dist/
+.vs/
+bin/
+obj/
+*.exe
+*.log
+*.zip
+cadence-*.txt
+performances-*.txt
+*.bak
+*.tmp
+*.user
+*.suo
+.env
+.env.*
+*.pfx
+*.pem
+*.key
+civilisation*.xml
+partie*.xml
